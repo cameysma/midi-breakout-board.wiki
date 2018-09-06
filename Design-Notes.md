@@ -5,8 +5,25 @@
 > 0 (current ON) and the stop bit is a logical 1 (current OFF). Bytes are sent
 > LSB first.
 
-# Opto-isolator
+# Optocouplers
+> An LED emitter, combined with a photodetector in close proximity, forms a
+> very useful object known variously as an optocoupler, opto-isolator, or
+> photocoupler. In a nutshell, optocouplers let you send digital
+> (and sometimes analog) signals between circuits with sperate grounds. This
+> "galvanic isolation" is a good way to prevent ground loops in equipment that
+> drivers a remote load.
+
 > The receiver must require less than 5 mA to turn on. Rise and fall times
 > should be less than 2 us.
 
-The electrical specification suggests the Sharp PC-900V and HP 6N138.
+The electrical specification suggests the Sharp PC-900V and HP 6N138. The Sharp
+PC-900V is a clone of the H11L1, originally made by General Electric.
+ON Semiconductor's clone seems a good choice.
+
+# MIDI Device Connectors
+> The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
+> female panel-mount receptables.
+
+The electrical specification suggests the SWITCHCRAFT 57PC5F. This connector is
+available from the American supply on Farnell, this implies a shipping cost of
+25 euro. The Pro Signal PSG03463 seems a good alternative.
