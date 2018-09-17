@@ -1,11 +1,13 @@
-# UART
+# MIDI interface
+
+## UART
 > The hardware MIDI interface operates at 31.25 (+/- 1 %) Kbaud, asynchronous,
 > with a start bit, 8 data bits (D0 to D7), and a stop bit. This makes a total
 > of 10 bits for a period of 320 us per serial byte. The start bit is a logical
 > 0 (current ON) and the stop bit is a logical 1 (current OFF). Bytes are sent
 > LSB first.
 
-# Optocouplers
+## Optocouplers
 > An LED emitter, combined with a photodetector in close proximity, forms a
 > very useful object known variously as an optocoupler, opto-isolator, or
 > photocoupler. In a nutshell, optocouplers let you send digital
@@ -20,10 +22,16 @@ The electrical specification suggests the Sharp PC-900V and HP 6N138. The Sharp
 PC-900V is a clone of the H11L1, originally made by General Electric.
 ON Semiconductor's clone seems a good choice.
 
-# MIDI Device Connectors
+## MIDI Device Connectors
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
 > female panel-mount receptables.
 
 The electrical specification suggests the SWITCHCRAFT 57PC5F. This connector is
 available from the American supply on Farnell, this implies a shipping cost of
 25 euro. The Pro Signal PSG03463 seems a good alternative.
+
+## Buffers
+> The buffer shown in the MIDI Out circuit driving RC is optional and system-dependent,
+> and if present, may be implemented as an IC gate or transistor or a combination.
+
+The 74LVC1G07 is a good candidate.
