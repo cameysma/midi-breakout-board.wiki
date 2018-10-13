@@ -1,6 +1,13 @@
 # MIDI breakout board
 The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org/specifications/item/midi-din-electrical-specification).
 
+## Reference designs
+| Name | Buffer | Diode | Opto-Isolator |
+|------|--------|-------|---------------|
+| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138  |
+| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S |
+| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S |
+
 ## UART
 > The hardware MIDI interface operates at 31.25 (+/- 1 %) Kbaud, asynchronous,
 > with a start bit, 8 data bits (D0 to D7), and a stop bit. This makes a total
