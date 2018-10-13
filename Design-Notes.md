@@ -1,4 +1,5 @@
-# MIDI interface
+# MIDI beakout board
+The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org/specifications/item/midi-din-electrical-specification).
 
 ## UART
 > The hardware MIDI interface operates at 31.25 (+/- 1 %) Kbaud, asynchronous,
