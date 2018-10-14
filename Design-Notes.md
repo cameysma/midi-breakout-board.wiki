@@ -1,12 +1,13 @@
-# MIDI breakout board
+# MIDI Breakout Board
 The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org/specifications/item/midi-din-electrical-specification).
 
-## Reference designs
+## Reference Designs
 | Name | Buffer | Diode | Opto-Isolator |
 |------|--------|-------|---------------|
-| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138  |
-| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S |
-| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S |
+| MIDI DIN electrical specification                                | / | 1N914  | PC900V or 6N138 |
+| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138           |
+| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S          |
+| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S          |
 
 ## UART
 > The hardware MIDI interface operates at 31.25 (+/- 1 %) Kbaud, asynchronous,
