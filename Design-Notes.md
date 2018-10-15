@@ -44,14 +44,6 @@ The electrical specification suggests the [Sharp PC-900V](http://pdf.datasheetca
 
 Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the [H11L1M](http://www.onsemi.com/pub/Collateral/H11L3M-D.pdf) and [6N138M](http://www.onsemi.com/pub/Collateral/HCPL2731M-D.pdf).
 
-### Absolute Maximum Ratings
-| Name   | Continuous Forward Current | Reverse Voltage | Output Current |
-|--------|----------------------------|-----------------|----------------|
-| PC900V | 50 mA                      | 6 V             | 50 mA          |
-| H11L1M | 30 mA                      | 6 V             | 50 mA          |
-| 6N138  | 20 mA                      | 5 V             | 60 mA          | 
-| 6N138M | 20 mA                      | 5 V             | 60 mA          |
-
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
 > female panel-mount receptables.
