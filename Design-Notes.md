@@ -5,9 +5,12 @@ The official MIDI DIN electrical specification can be found at [The MIDI Associa
 | Name | Buffer | Diode | Opto-Isolator |
 |------|--------|-------|---------------|
 | [MIDI DIN electrical specification](https://www.midi.org/specifications/item/midi-din-electrical-specification) | / | 1N914 | PC900V or 6N138 |
-| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138           |
-| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S          |
-| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S          |
+| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138  |
+| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S |
+| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S |
+
+## Circuit
+> The MIDI circuit is a 5 mA current loop; logical 0 is current ON.
 
 ## UART
 > The hardware MIDI interface operates at 31.25 (+/- 1 %) Kbaud, asynchronous,
@@ -36,9 +39,18 @@ The 74LVC1G07 is a good candidate.
 > The receiver must require less than 5 mA to turn on. Rise and fall times
 > should be less than 2 us.
 
-The electrical specification suggests the Sharp PC-900V and HP 6N138.
-[This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC-900V is a clone of the H11L1, originally made by General Electric.
-Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the H11L1M and 6N138M.
+The electrical specification suggests the [Sharp PC-900V](http://pdf.datasheetcatalog.com/datasheet/Sharp/mXyzrwzr.pdf) and [HP 6N138](http://pdf.datasheetcatalog.com/datasheet/hp/6N138.pdf).
+[This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC900V is a clone of the H11L1, originally made by General Electric.
+
+Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the [H11L1M](http://www.onsemi.com/pub/Collateral/H11L3M-D.pdf) and [6N138M](http://www.onsemi.com/pub/Collateral/HCPL2731M-D.pdf).
+
+### Absolute Maximum Ratings
+| Name   | Continuous Forward Current | Reverse Voltage | Output Current |
+|--------|----------------------------|-----------------|----------------|
+| PC900V | 50 mA                      | 6 V             | 50 mA          |
+| H11L1M | 30 mA                      | 6 V             | 50 mA          |
+| 6N138  | 20 mA                      | 5 V             | 60 mA          | 
+| 6N138M | 20 mA                      | 5 V             | 60 mA          |
 
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
