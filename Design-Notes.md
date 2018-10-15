@@ -1,10 +1,10 @@
 # MIDI Breakout Board
-The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org/specifications/item/midi-din-electrical-specification).
+The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org).
 
 ## Reference Designs
 | Name | Buffer | Diode | Opto-Isolator |
 |------|--------|-------|---------------|
-| MIDI DIN electrical specification                                | / | 1N914  | PC900V or 6N138 |
+| [MIDI DIN electrical specification](https://www.midi.org/specifications/item/midi-din-electrical-specification) | / | 1N914 | PC900V or 6N138 |
 | [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138           |
 | [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S          |
 | [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S          |
@@ -29,16 +29,16 @@ The 74LVC1G07 is a good candidate.
 > An LED emitter, combined with a photodetector in close proximity, forms a
 > very useful object known variously as an optocoupler, opto-isolator, or
 > photocoupler. In a nutshell, optocouplers let you send digital
-> (and sometimes analog) signals between circuits with sperate grounds. This
+> (and sometimes analog) signals between circuits with seperate grounds. This
 > "galvanic isolation" is a good way to prevent ground loops in equipment that
 > drivers a remote load.
 
 > The receiver must require less than 5 mA to turn on. Rise and fall times
 > should be less than 2 us.
 
-The electrical specification suggests the Sharp PC-900V and HP 6N138. The Sharp
-PC-900V is a clone of the H11L1, originally made by General Electric.
-ON Semiconductor's clone seems a good choice.
+The electrical specification suggests the Sharp PC-900V and HP 6N138.
+[This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC-900V is a clone of the H11L1, originally made by General Electric.
+Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the H11L1M and 6N138M.
 
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
