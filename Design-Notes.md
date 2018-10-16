@@ -5,9 +5,9 @@ The official MIDI DIN electrical specification can be found at [The MIDI Associa
 | Name | Buffer | Diode | Opto-Isolator |
 |------|--------|-------|---------------|
 | [MIDI DIN electrical specification](https://www.midi.org/specifications/item/midi-din-electrical-specification) | / | 1N914 | PC900V or 6N138 |
-| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138  |
-| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138S |
-| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138S |
+| [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138 |
+| [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138 |
+| [Sparkfun](https://www.sparkfun.com/products/retired/9598)       | / | /      | 6N138 |
 
 ## Circuit
 > The MIDI circuit is a 5 mA current loop; logical 0 is current ON.
