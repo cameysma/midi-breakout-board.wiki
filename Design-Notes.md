@@ -51,7 +51,8 @@ The H11L1M features a Schmitt trigger output.
 
 The 6N138M features a high gain split Darlington photodetector.
 
-As most designs do, we will choose the 6N138M.
+The design will use neither.
+Instead the [6N137M](http://www.onsemi.com/pub/Collateral/HCPL2631M-D.pdf) is proposed.
 
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
