@@ -39,7 +39,7 @@ The 74LVC1G07 is a good candidate.
 > The receiver must require less than 5 mA to turn on. Rise and fall times
 > should be less than 2 us.
 
-The electrical specification suggests the [Sharp PC-900V](http://pdf.datasheetcatalog.com/datasheet/Sharp/mXyzrwzr.pdf) and [HP 6N138](http://pdf.datasheetcatalog.com/datasheet/hp/6N138.pdf).
+The electrical specification suggests the [Sharp PC900V](http://pdf.datasheetcatalog.com/datasheet/Sharp/mXyzrwzr.pdf) and the [HP 6N138](http://pdf.datasheetcatalog.com/datasheet/hp/6N138.pdf).
 [This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC900V is a clone of the H11L1, originally made by General Electric.
 
 Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the H11L1 and the [6N138](http://www.onsemi.com/pub/Collateral/HCPL2731-D.PDF).
