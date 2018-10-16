@@ -2,8 +2,8 @@
 The official MIDI DIN electrical specification can be found at [The MIDI Association's website](https://www.midi.org).
 
 ## Reference Designs
-| Name | Buffer | Diode | Opto-Isolator |
-|------|--------|-------|---------------|
+| Name | Buffer | Diode | Optocoupler |
+|------|--------|-------|-------------|
 | [MIDI DIN electrical specification](https://www.midi.org/specifications/item/midi-din-electrical-specification) | / | 1N914 | PC900V or 6N138 |
 | [uBLD Electronics](http://ubld.it/products/midi-breakout-board/) | / | 1N4148 | 6N138 |
 | [HobbyTronics](https://www.hobbytronics.co.uk/midi-breakout)     | / | /      | 6N138 |
@@ -28,7 +28,7 @@ The 74LVC1G07 is a good candidate.
 ## Diode
 > Reverse voltage protection for opto-isolator
 
-## Opto-Isolator
+## Optocoupler
 > An LED emitter, combined with a photodetector in close proximity, forms a
 > very useful object known variously as an optocoupler, opto-isolator, or
 > photocoupler. In a nutshell, optocouplers let you send digital
@@ -43,9 +43,15 @@ The electrical specification suggests the [Sharp PC900V](http://pdf.datasheetcat
 [This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC900V is a clone of the H11L1, originally made by General Electric.
 
 Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the H11L1 and the [6N138](http://www.onsemi.com/pub/Collateral/HCPL2731-D.PDF).
-However the former is not available. The latter is not recommended for new designs.
-
+However the former is not available.
+The latter is not recommended for new designs.
 The new equivalent parts are the [H11L1M](http://www.onsemi.com/pub/Collateral/H11L3M-D.pdf) and the [6N138M](http://www.onsemi.com/pub/Collateral/HCPL2731M-D.pdf).
+
+The H11L1M features a Schmitt trigger output.
+
+The 6N138M features a high gain split Darlington photodetector.
+
+As most designs do, we will choose the 6N138M.
 
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
