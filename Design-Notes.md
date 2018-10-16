@@ -42,7 +42,10 @@ The 74LVC1G07 is a good candidate.
 The electrical specification suggests the [Sharp PC-900V](http://pdf.datasheetcatalog.com/datasheet/Sharp/mXyzrwzr.pdf) and [HP 6N138](http://pdf.datasheetcatalog.com/datasheet/hp/6N138.pdf).
 [This answer on StackExchange](https://electronics.stackexchange.com/a/306271) says that the PC900V is a clone of the H11L1, originally made by General Electric.
 
-Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the [H11L1M](http://www.onsemi.com/pub/Collateral/H11L3M-D.pdf) and [6N138M](http://www.onsemi.com/pub/Collateral/HCPL2731M-D.pdf).
+Fairchild Semiconductor, which is now part of ON Semiconductor, produce both the H11L1 and the [6N138](http://www.onsemi.com/pub/Collateral/HCPL2731-D.PDF).
+However the former is not available. The latter is not recommended for new designs.
+
+The new equivalent parts are the [H11L1M](http://www.onsemi.com/pub/Collateral/H11L3M-D.pdf) and the [6N138M](http://www.onsemi.com/pub/Collateral/HCPL2731M-D.pdf).
 
 ## MIDI Device Connector
 > The MIDI Out, In, and optional Thru jacks shall be DIN 5-pin (180 degree)
