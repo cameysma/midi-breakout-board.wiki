@@ -28,6 +28,9 @@ The 74LVC1G07 is a good candidate.
 ## Diode
 > Reverse voltage protection for opto-isolator
 
+The standard suggests the [1N914](http://www.onsemi.com/pub/Collateral/1N914-D.PDF).
+The 1N4148 will be used, as it is essentially the same as the 1N914.
+
 ## Optocoupler
 > An LED emitter, combined with a photodetector in close proximity, forms a
 > very useful object known variously as an optocoupler, opto-isolator, or
